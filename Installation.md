@@ -1,4 +1,3 @@
-### Installation
 
 * git clone https://github.com/lvntayn/laravel-social-network.git projectname
 * cd projectname
